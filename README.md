@@ -1,4 +1,4 @@
-# MadLibs
+# MadLibs Using Python
 # Program ID: Period 9 Madliib Program
 #Author:Tahamidul Hoque
 #Purpose: To create a Madlib prorgams using join,concations, Upper- and lower-case functions, split,  replace and join
